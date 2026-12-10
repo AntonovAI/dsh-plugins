@@ -1,0 +1,19 @@
+- insert:
+    - id: file-work-trash
+      name: dsh-file-work-trash
+      config: {}
+    - id: file-work-rename
+      name: dsh-file-work-rename
+      config: {}
+    - id: file-work-edit
+      name: dsh-file-work-edit
+      config: {}
+    - id: file-work-move
+      name: dsh-file-work-move
+      config: {}
+    - id: file-work-upload
+      name: dsh-file-work-upload
+      config: {}
+    - id: file-work-create
+      name: dsh-file-work-create
+      config: {}
