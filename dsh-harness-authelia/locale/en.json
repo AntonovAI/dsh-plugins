@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Authelia sign-in reminder",
+    "description": "Shows a sign-in link when Authelia requires a new sign-in. Return to the same chat and draft without automatically resending. Requires the Web Harness gateway check route."
+  }
+}

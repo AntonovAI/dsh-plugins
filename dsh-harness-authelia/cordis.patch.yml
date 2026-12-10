@@ -1,0 +1,3 @@
+- insert:
+    - id: harness-authelia
+      name: '@local/dsh-harness-authelia'
