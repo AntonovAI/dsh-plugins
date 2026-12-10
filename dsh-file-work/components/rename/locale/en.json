@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "File rename",
+    "description": "Rename a file or folder in its current directory without replacing existing entries."
+  }
+}
