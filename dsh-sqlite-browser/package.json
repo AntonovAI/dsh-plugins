@@ -1,0 +1,53 @@
+{
+  "name": "dsh-sqlite-browser",
+  "version": "0.3.1",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.21.0 <25",
+    "dsh": "0.2.2-rc.5"
+  },
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "lib",
+    "locale",
+    "cordis.patch.yml",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml",
+      "platforms": [
+        "darwin",
+        "linux"
+      ]
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/bridge.test.ts test/client.test.ts test/client-state.test.ts test/database.test.ts test/read.test.ts test/search.test.ts test/write.test.ts",
+    "check": "node build.mjs && tsc --noEmit && node --run test",
+    "test:desktop": "node --test test/desktop.test.ts test/lifecycle.test.ts"
+  },
+  "devDependencies": {
+    "@types/node": "24.12.0",
+    "@types/react": "18.3.31",
+    "esbuild": "0.25.12",
+    "typescript": "7.0.2"
+  }
+}

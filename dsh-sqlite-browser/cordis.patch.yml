@@ -1,0 +1,4 @@
+- insert:
+    - id: sqlite-browser
+      name: dsh-sqlite-browser
+      config: {}
