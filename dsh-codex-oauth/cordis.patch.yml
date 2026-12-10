@@ -1,0 +1,9 @@
+- insert:
+    - id: codex-oauth-provider
+      name: dsh-codex-oauth
+    - id: codex-oauth-images
+      name: dsh-codex-oauth/images
+    - id: codex-oauth-quota
+      name: dsh-codex-oauth/quota
+    - id: codex-oauth-search
+      name: dsh-codex-oauth/search
