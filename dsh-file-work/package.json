@@ -1,0 +1,48 @@
+{
+  "name": "dsh-file-work",
+  "version": "0.1.11",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "dependencies": {
+    "dsh-file-work-trash": "0.1.11",
+    "dsh-file-work-rename": "0.1.11",
+    "dsh-file-work-edit": "0.1.11",
+    "dsh-file-work-move": "0.1.11",
+    "dsh-file-work-upload": "0.1.11",
+    "dsh-file-work-create": "0.1.11",
+    "koffi": "3.1.1",
+    "@koromix/koffi-darwin-arm64": "3.1.1",
+    "@koromix/koffi-darwin-x64": "3.1.1",
+    "@koromix/koffi-linux-arm64": "3.1.1",
+    "@koromix/koffi-linux-x64": "3.1.1"
+  },
+  "bundleDependencies": [
+    "dsh-file-work-trash",
+    "dsh-file-work-rename",
+    "dsh-file-work-edit",
+    "dsh-file-work-move",
+    "dsh-file-work-upload",
+    "dsh-file-work-create",
+    "koffi",
+    "@koromix/koffi-darwin-arm64",
+    "@koromix/koffi-darwin-x64",
+    "@koromix/koffi-linux-arm64",
+    "@koromix/koffi-linux-x64"
+  ],
+  "files": [
+    "cordis.patch.yml",
+    "locale",
+    "shared",
+    "icon.svg",
+    "docs"
+  ]
+}
