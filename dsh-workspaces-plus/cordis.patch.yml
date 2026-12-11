@@ -1,0 +1,13 @@
+- insert:
+    - id: workspaces-plus
+      name: dsh-workspaces-plus
+    - id: workspaces-plus-instructions
+      name: ./components/workspace-instructions/index.js
+    - id: workspaces-plus-hooks
+      name: ./components/workspace-hooks/index.js
+    - id: workspaces-plus-memory
+      name: ./components/workspace-memory/index.js
+    - id: workspaces-plus-mcp
+      name: ./components/workspace-mcp/index.js
+    - id: workspaces-plus-tools
+      name: ./components/workspace-tools/index.js
