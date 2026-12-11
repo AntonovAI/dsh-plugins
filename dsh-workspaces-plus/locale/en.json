@@ -1,6 +1,0 @@
-{
-  "meta": {
-    "title": "Workspaces Plus",
-    "description": "Create named workspaces in a common directory or under a registered workspace. Open Settings from the workspace menu to rename the workspace, edit its instructions, and manage its source files. Skills shows the DSH catalog for new sessions: add skills from ZIP and manage local versions. Hooks runs explicitly enabled scripts after a successful response. Memory keeps Markdown notes in each workspace and can add memory instructions and up to 100 index lines to chats. Turn off the menu item and dialog with the workspaces-plus-instructions switch. For macOS and Linux."
-  }
-}
